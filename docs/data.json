@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T14:27:42.900019Z",
+ "generated": "2026-11-30T17:15:27.319735Z",
  "items": [
   {
    "category": "Mobilya & Yatak",
@@ -606,6 +606,28 @@
    "currency": "EUR",
    "published": "2026-11-24+01:00",
    "url": "https://ted.europa.eu/en/notice/-/detail/815446-2026"
+  },
+  {
+   "category": "Kurumsal Tekstil",
+   "id": "829219-2026",
+   "title": "Lengyelország – Különféle szolgáltatások – PN-32/26 Świadczenie kompleksowej usługi prania wraz z usługami towarzyszącymi oraz dostawą obuwia",
+   "buyer": "Szpitale Zachodniopomorskie Samodzielny Publiczny Zakład Opieki Zdrowotnej",
+   "country": "POL",
+   "cpv": [
+    "98300000",
+    "39518000",
+    "33199000",
+    "18832000",
+    "98300000",
+    "39518000",
+    "33199000",
+    "18832000"
+   ],
+   "deadline": "2026-12-09+01:00",
+   "value": null,
+   "currency": null,
+   "published": "2026-11-30+01:00",
+   "url": "https://ted.europa.eu/en/notice/-/detail/829219-2026"
   },
   {
    "category": "Kurumsal Tekstil",
@@ -1337,6 +1359,45 @@
   },
   {
    "category": "Kurumsal Tekstil",
+   "id": "830208-2026",
+   "title": "Franciaország – Sátor – Fabrication et livraison de barnums",
+   "buyer": "Région Auvergne Rhône Alpes",
+   "country": "FRA",
+   "cpv": [
+    "39522530",
+    "39522530"
+   ],
+   "deadline": "2026-12-30+02:00",
+   "value": "10000000",
+   "currency": "EUR",
+   "published": "2026-11-30+01:00",
+   "url": "https://ted.europa.eu/en/notice/-/detail/830208-2026"
+  },
+  {
+   "category": "Kurumsal Tekstil",
+   "id": "828984-2026",
+   "title": "Csehország – Mosodai és vegytisztító szolgáltatások – Komplexní servis prádla",
+   "buyer": "Fakultní nemocnice u sv. Anny v Brně",
+   "country": "CZE",
+   "cpv": [
+    "98310000",
+    "39518000",
+    "85112100",
+    "98310000",
+    "98310000",
+    "39518000",
+    "85112100",
+    "39518000",
+    "85112100"
+   ],
+   "deadline": "2026-12-31+01:00",
+   "value": "165000000",
+   "currency": "CZK",
+   "published": "2026-11-30+01:00",
+   "url": "https://ted.europa.eu/en/notice/-/detail/828984-2026"
+  },
+  {
+   "category": "Kurumsal Tekstil",
    "id": "812525-2026",
    "title": "Lengyelország – Különféle bútorzat – Dostawa wyposażenia do pracowni w Zespole Szkół Morskich w Gdańsku przy ul. Wyzwolenia, w ramach projektu: Gdańsk miastem zawodowców rozwój infrastruktury i wyposażenie szkół zawodowych w Gdańsku – etap II – Część C",
    "buyer": "Dyrekcja Rozbudowy Miasta Gdańska działająca w imieniu i na rzecz Gminy Miasta Gdańska",
@@ -1392,6 +1453,38 @@
    "currency": null,
    "published": "2026-11-27+01:00",
    "url": "https://ted.europa.eu/en/notice/-/detail/827283-2026"
+  },
+  {
+   "category": "Kurumsal Tekstil",
+   "id": "828495-2026",
+   "title": "Lengyelország – Mosodai és vegytisztító szolgáltatások – ŚWIADCZENIE KOMPLEKSOWEJ USŁUGI PRANIA WRAZ Z TRANSPORTEM, NAJMEM BIELIZNY SZPITALNEJ ORAZ SYSTEMEM RFID LUB RÓWNOWAŻNYM DLA SZPITALA SPECJALISTYCZNEGO IM. LUDWIKA RYDYGIERA W KRAKOWIE SP. Z O.O.",
+   "buyer": "Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie Sp. z o.o.",
+   "country": "POL",
+   "cpv": [
+    "98310000",
+    "98311000",
+    "98315000",
+    "98393000",
+    "39518000",
+    "60000000",
+    "98310000",
+    "98310000",
+    "98311000",
+    "98315000",
+    "98393000",
+    "39518000",
+    "60000000",
+    "98311000",
+    "98315000",
+    "98393000",
+    "39518000",
+    "60000000"
+   ],
+   "deadline": "2027-01-04+01:00",
+   "value": null,
+   "currency": null,
+   "published": "2026-11-30+01:00",
+   "url": "https://ted.europa.eu/en/notice/-/detail/828495-2026"
   },
   {
    "category": "Mobilya & Yatak",
@@ -1511,6 +1604,32 @@
    "currency": null,
    "published": "2026-11-27+01:00",
    "url": "https://ted.europa.eu/en/notice/-/detail/825153-2026"
+  },
+  {
+   "category": "Kurumsal Tekstil",
+   "id": "829399-2026",
+   "title": "Románia – Különféle bútorzat – Dotari si echipamente in cadrul Proiectului AMENAJARE CENTRU CULTURAL SI ZONA PIETONALA CENTRALA IN ORASUL SOVATA, SMIS 324821 – 13 LOTURI",
+   "buyer": "Orasul Sovata (Primaria Oras Sovata)",
+   "country": "ROU",
+   "cpv": [
+    "39290000",
+    "42416100",
+    "30213100",
+    "42999100",
+    "39515000",
+    "39153000",
+    "39111200",
+    "39290000",
+    "39112000",
+    "39120000",
+    "39112000",
+    "31521100"
+   ],
+   "deadline": "2027-01-05+02:00",
+   "value": "300000",
+   "currency": "RON",
+   "published": "2026-11-30+01:00",
+   "url": "https://ted.europa.eu/en/notice/-/detail/829399-2026"
   },
   {
    "category": "Mobilya & Yatak",
