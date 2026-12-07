@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T14:36:22.366097Z",
+ "generated": "2026-12-07T17:23:40.233925Z",
  "items": [
   {
    "category": "Kurumsal Tekstil",
@@ -685,6 +685,38 @@
    "url": "https://ted.europa.eu/en/notice/-/detail/840700-2026"
   },
   {
+   "category": "Kurumsal Tekstil",
+   "id": "847212-2026",
+   "title": "Lengyelország – Kórházi textíliák – Dostawy bielizny i pościeli jednorazowej",
+   "buyer": "Dolnośląski Szpital Specjalistyczny im. T. Marciniaka – Centrum Medycyny Ratunkowej",
+   "country": "POL",
+   "cpv": [
+    "39518000",
+    "39512000",
+    "33771200",
+    "33771200",
+    "33771200",
+    "39518000",
+    "39518000",
+    "39518000",
+    "39518000",
+    "39518000",
+    "39512000",
+    "39512000",
+    "39512000",
+    "39518000",
+    "39518000",
+    "39518000",
+    "39518000",
+    "39512000"
+   ],
+   "deadline": "2026-12-21+01:00",
+   "value": "881013.50",
+   "currency": "PLN",
+   "published": "2026-12-07+01:00",
+   "url": "https://ted.europa.eu/en/notice/-/detail/847212-2026"
+  },
+  {
    "category": "Mobilya & Yatak",
    "id": "828313-2026",
    "title": "Lengyelország – Építési munkák – ZK-DZP.48.2026 - Budowa budynku dydaktycznego Wydziału Informatyki Politechniki Białostockiej (Podlaskie Centrum Technologii Cyfrowych) na działce o nr ew. gr. 995 przy ul. Wiejskiej/Świerkowej w Białymstoku w formule „zaprojektuj i wybuduj",
@@ -883,6 +915,32 @@
    "currency": "EUR",
    "published": "2026-12-04+01:00",
    "url": "https://ted.europa.eu/en/notice/-/detail/844581-2026"
+  },
+  {
+   "category": "Kurumsal Tekstil",
+   "id": "849238-2026",
+   "title": "Észtország – Bútorok – Heleni Kooli sisustus",
+   "buyer": "Tallinna Linnavaraamet",
+   "country": "EST",
+   "cpv": [
+    "39100000",
+    "39160000",
+    "39515400",
+    "30000000",
+    "39000000",
+    "32300000",
+    "39100000",
+    "39515400",
+    "30000000",
+    "39160000",
+    "39000000",
+    "32300000"
+   ],
+   "deadline": "2026-12-21+02:00",
+   "value": null,
+   "currency": null,
+   "published": "2026-12-07+01:00",
+   "url": "https://ted.europa.eu/en/notice/-/detail/849238-2026"
   },
   {
    "category": "Mobilya & Yatak",
@@ -1323,6 +1381,32 @@
    "currency": null,
    "published": "2026-12-02+01:00",
    "url": "https://ted.europa.eu/en/notice/-/detail/837905-2026"
+  },
+  {
+   "category": "Kurumsal Tekstil",
+   "id": "849089-2026",
+   "title": "Lengyelország – Takarók – Dostawa pościeli, koców i poduszek do nowych kwater internatowych.",
+   "buyer": "Agencja Mienia Wojskowego",
+   "country": "POL",
+   "cpv": [
+    "39511100",
+    "39512000",
+    "39512100",
+    "39516120",
+    "39511100",
+    "39511100",
+    "39512000",
+    "39512100",
+    "39516120",
+    "39512000",
+    "39512100",
+    "39516120"
+   ],
+   "deadline": "2027-01-05+01:00",
+   "value": null,
+   "currency": null,
+   "published": "2026-12-07+01:00",
+   "url": "https://ted.europa.eu/en/notice/-/detail/849089-2026"
   },
   {
    "category": "Mobilya & Yatak",
