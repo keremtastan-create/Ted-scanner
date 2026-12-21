@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T10:59:43.964486Z",
+ "generated": "2026-12-21T13:23:49.535142Z",
  "items": [
   {
    "category": "Mobilya & Yatak",
@@ -32,65 +32,6 @@
    "currency": null,
    "published": "2026-12-15+01:00",
    "url": "https://ted.europa.eu/en/notice/-/detail/869150-2026"
-  },
-  {
-   "category": "Mobilya & Yatak",
-   "id": "867096-2026",
-   "title": "Lengyelország – Laboratóriumi bútor – Dostawa mebli laboratoryjnych dla jednostek organizacyjnych Śląskiego Uniwersytetu Medycznego w Katowicach.",
-   "buyer": "Śląski Uniwersytet Medyczny w Katowicach",
-   "country": "POL",
-   "cpv": [
-    "39180000",
-    "39180000",
-    "39180000",
-    "39180000"
-   ],
-   "deadline": "2026-12-18+01:00",
-   "value": null,
-   "currency": null,
-   "published": "2026-12-14+01:00",
-   "url": "https://ted.europa.eu/en/notice/-/detail/867096-2026"
-  },
-  {
-   "category": "Mobilya & Yatak",
-   "id": "867852-2026",
-   "title": "Lengyelország – Oktatási berendezések – Doposażenie pracowni specjalistycznych Zespołu Szkół Budowlanych im. Kazimierza Wielkiego w Szczecinie",
-   "buyer": "GMINA MIASTO SZCZECIN Biuro ds. Zamówień Publicznych Urzędu Miasta Szczecin",
-   "country": "POL",
-   "cpv": [
-    "39162000",
-    "31700000",
-    "39160000",
-    "39162000",
-    "39162000",
-    "39162000",
-    "39162000",
-    "39162000",
-    "39162000",
-    "39162000",
-    "39162000",
-    "31700000",
-    "39160000",
-    "31700000",
-    "39160000",
-    "31700000",
-    "39160000",
-    "31700000",
-    "39160000",
-    "31700000",
-    "39160000",
-    "31700000",
-    "39160000",
-    "31700000",
-    "39160000",
-    "31700000",
-    "39160000"
-   ],
-   "deadline": "2026-12-18+01:00",
-   "value": null,
-   "currency": null,
-   "published": "2026-12-14+01:00",
-   "url": "https://ted.europa.eu/en/notice/-/detail/867852-2026"
   },
   {
    "category": "Mobilya & Yatak",
@@ -552,6 +493,38 @@
    "url": "https://ted.europa.eu/en/notice/-/detail/876799-2026"
   },
   {
+   "category": "Kurumsal Tekstil",
+   "id": "887285-2026",
+   "title": "Lengyelország – Mosodai és vegytisztító szolgáltatások – ŚWIADCZENIE KOMPLEKSOWEJ USŁUGI PRANIA WRAZ Z TRANSPORTEM, NAJMEM BIELIZNY SZPITALNEJ ORAZ SYSTEMEM RFID LUB RÓWNOWAŻNYM DLA SZPITALA SPECJALISTYCZNEGO IM. LUDWIKA RYDYGIERA W KRAKOWIE SP. Z O.O.",
+   "buyer": "Szpital Specjalistyczny im. Ludwika Rydygiera w Krakowie Sp. z o.o.",
+   "country": "POL",
+   "cpv": [
+    "98310000",
+    "98311000",
+    "98315000",
+    "98393000",
+    "39518000",
+    "60000000",
+    "98310000",
+    "98310000",
+    "98311000",
+    "98315000",
+    "98393000",
+    "39518000",
+    "60000000",
+    "98311000",
+    "98315000",
+    "98393000",
+    "39518000",
+    "60000000"
+   ],
+   "deadline": "2027-01-07+01:00",
+   "value": null,
+   "currency": null,
+   "published": "2026-12-21+01:00",
+   "url": "https://ted.europa.eu/en/notice/-/detail/887285-2026"
+  },
+  {
    "category": "Mobilya & Yatak",
    "id": "871874-2026",
    "title": "Németország – Különféle bútorok és felszerelések – Möblierung-Neubau eines eingeschossigen Hortgebäudes am Schulstandort Truppener Straße, 01920 Ralbitz-Rosenthal",
@@ -927,6 +900,32 @@
    "url": "https://ted.europa.eu/en/notice/-/detail/872246-2026"
   },
   {
+   "category": "Kurumsal Tekstil",
+   "id": "887194-2026",
+   "title": "Litvánia – Csészék – Ekipuotės prekės",
+   "buyer": "GYNYBOS RESURSŲ AGENTŪRA PRIE KAM",
+   "country": "LTU",
+   "cpv": [
+    "39221121",
+    "38111100",
+    "39522540",
+    "39221121",
+    "39221121",
+    "39221121",
+    "38111100",
+    "39522540",
+    "38111100",
+    "39522540",
+    "38111100",
+    "39522540"
+   ],
+   "deadline": "2027-01-15+02:00",
+   "value": null,
+   "currency": null,
+   "published": "2026-12-21+01:00",
+   "url": "https://ted.europa.eu/en/notice/-/detail/887194-2026"
+  },
+  {
    "category": "Mobilya & Yatak",
    "id": "872246-2026",
    "title": "Lettország – Multimédiás berendezések – Multisensorā aprīkojuma piegāde Sveķu pamatskolai",
@@ -1228,6 +1227,28 @@
    "url": "https://ted.europa.eu/en/notice/-/detail/882759-2026"
   },
   {
+   "category": "Kurumsal Tekstil",
+   "id": "886966-2026",
+   "title": "Franciaország – Bútortervezési szolgáltatások – Conception, fourniture, pose, dépose, entretien, réparation et stockage de structures autoportantes de voiles d'ombrage pour la Ville de Paris",
+   "buyer": "Ville de Paris - DFA- SDA",
+   "country": "FRA",
+   "cpv": [
+    "79934000",
+    "34928400",
+    "45233293",
+    "39522400",
+    "79934000",
+    "34928400",
+    "45233293",
+    "39522400"
+   ],
+   "deadline": "2027-01-19+01:00",
+   "value": null,
+   "currency": null,
+   "published": "2026-12-21+01:00",
+   "url": "https://ted.europa.eu/en/notice/-/detail/886966-2026"
+  },
+  {
    "category": "Mobilya & Yatak",
    "id": "867708-2026",
    "title": "Csehország – Orvosi felszerelések – Dodávka dekontaminační technologie včetně rekonstrukce dekontaminačních místností na Gastroenterologickém centru MNUL",
@@ -1348,6 +1369,29 @@
    "currency": null,
    "published": "2026-12-14+01:00",
    "url": "https://ted.europa.eu/en/notice/-/detail/864573-2026"
+  },
+  {
+   "category": "Kurumsal Tekstil",
+   "id": "888457-2026",
+   "title": "Magyarország – Kórházi textíliák – Műtéti izoláló szettek beszerzése / 2026. újra",
+   "buyer": "Somogy Megyei Kaposi Mór Oktató Kórház",
+   "country": "HUN",
+   "cpv": [
+    "39518000",
+    "39518000",
+    "39518000",
+    "39518000",
+    "39518000",
+    "39518000",
+    "39518000",
+    "39518000",
+    "39518000"
+   ],
+   "deadline": "2027-01-21+01:00",
+   "value": null,
+   "currency": null,
+   "published": "2026-12-21+01:00",
+   "url": "https://ted.europa.eu/en/notice/-/detail/888457-2026"
   },
   {
    "category": "Mobilya & Yatak",
@@ -1518,6 +1562,30 @@
    "currency": null,
    "published": "2026-12-17+01:00",
    "url": "https://ted.europa.eu/en/notice/-/detail/877036-2026"
+  },
+  {
+   "category": "Kurumsal Tekstil",
+   "id": "885298-2026",
+   "title": "Lengyelország – Mosodai és vegytisztító szolgáltatások – Świadczenie kompleksowych usług pralniczych (pranie, dezynfekcja, prasowanie, maglowanie i reperacja bielizny oraz odzieży szpitalnej) wraz z dostawą nowych kompletów pościeli dla potrzeb Powiatowego Szpitala Specjalistycznego w Stalowej Woli",
+   "buyer": "Samodzielny Publiczny Zespół Zakładów Opieki Zdrowotnej Powiatowy Szpital Specjalistyczny w Stalowej Woli",
+   "country": "POL",
+   "cpv": [
+    "98310000",
+    "98311000",
+    "98315000",
+    "39512000",
+    "39518000",
+    "98310000",
+    "98311000",
+    "98315000",
+    "39512000",
+    "39518000"
+   ],
+   "deadline": "2027-01-25+01:00",
+   "value": null,
+   "currency": null,
+   "published": "2026-12-21+01:00",
+   "url": "https://ted.europa.eu/en/notice/-/detail/885298-2026"
   },
   {
    "category": "Mobilya & Yatak",
@@ -1761,6 +1829,28 @@
   },
   {
    "category": "Kurumsal Tekstil",
+   "id": "885017-2026",
+   "title": "Lengyelország – Katonai egyenruha – Dostawa przedmiotów umundurowania i wyekwipowania (umundurowanie galowe, wyjściowe i służbowe) dla Jednostki Wojskowej Nr 6021.",
+   "buyer": "Jednostka Wojskowa Nr 6021",
+   "country": "POL",
+   "cpv": [
+    "35811300",
+    "18212000",
+    "18332000",
+    "18443300",
+    "35811300",
+    "18212000",
+    "18332000",
+    "18443300"
+   ],
+   "deadline": "2027-01-27+01:00",
+   "value": "8059150.07",
+   "currency": "PLN",
+   "published": "2026-12-21+01:00",
+   "url": "https://ted.europa.eu/en/notice/-/detail/885017-2026"
+  },
+  {
+   "category": "Kurumsal Tekstil",
    "id": "882679-2026",
    "title": "Románia – Különleges célú járművek – Autocamion transport tabără mobilă finanțat prin Grantul nr 101122724 – RescEU – CBRN – DSIM - RO",
    "buyer": "Inspectoratul General pentru Situatii de Urgenta",
@@ -1809,6 +1899,59 @@
    "url": "https://ted.europa.eu/en/notice/-/detail/876929-2026"
   },
   {
+   "category": "Kurumsal Tekstil",
+   "id": "886487-2026",
+   "title": "Litvánia – Egyenruha – Komplektų maskuojančių ir palapinsiausčių pirkimas",
+   "buyer": "GYNYBOS RESURSŲ AGENTŪRA PRIE KAM",
+   "country": "LTU",
+   "cpv": [
+    "18110000",
+    "18212000",
+    "18110000",
+    "18110000",
+    "18212000",
+    "18212000"
+   ],
+   "deadline": "2027-02-01+02:00",
+   "value": null,
+   "currency": null,
+   "published": "2026-12-21+01:00",
+   "url": "https://ted.europa.eu/en/notice/-/detail/886487-2026"
+  },
+  {
+   "category": "Mobilya & Yatak",
+   "id": "872513-2026",
+   "title": "Franciaország – Kiállítási bútor – Marchés pour les équipements du Musée Historique de Villèle dans le cadre de la réhabilitation complète du site lots 17 à 26.",
+   "buyer": "DEPARTEMENT DE LA REUNION",
+   "country": "FRA",
+   "cpv": [
+    "39154000",
+    "79930000",
+    "45316000",
+    "92521100",
+    "92112000",
+    "45300000",
+    "31527260",
+    "32322000",
+    "32584000",
+    "45300000",
+    "45300000",
+    "39154000",
+    "92521100",
+    "32322000",
+    "79930000",
+    "79930000",
+    "32584000",
+    "45316000",
+    "92112000"
+   ],
+   "deadline": "2027-02-01+04:00",
+   "value": "1410000.0",
+   "currency": "EUR",
+   "published": "2026-12-16+01:00",
+   "url": "https://ted.europa.eu/en/notice/-/detail/872513-2026"
+  },
+  {
    "category": "Mobilya & Yatak",
    "id": "864889-2026",
    "title": "Németország – Irodabútor – Belieferung von Büromöbeln",
@@ -1823,6 +1966,22 @@
    "currency": null,
    "published": "2026-12-14+01:00",
    "url": "https://ted.europa.eu/en/notice/-/detail/864889-2026"
+  },
+  {
+   "category": "Kurumsal Tekstil",
+   "id": "885651-2026",
+   "title": "Belgium – Függönykarnisok és függők – PPC Pittem - Masterplan fase 1 - Perceel 13 Gordijnen U4/U5",
+   "buyer": "Kliniek Sint-Jozef VZW",
+   "country": "BEL",
+   "cpv": [
+    "44115810",
+    "39515100"
+   ],
+   "deadline": "2027-02-03+01:00",
+   "value": null,
+   "currency": null,
+   "published": "2026-12-21+01:00",
+   "url": "https://ted.europa.eu/en/notice/-/detail/885651-2026"
   },
   {
    "category": "Mobilya & Yatak",
@@ -1921,6 +2080,23 @@
   },
   {
    "category": "Mobilya & Yatak",
+   "id": "872570-2026",
+   "title": "Belgium – Kiállítási bútor – Marché public de conception et réalisation d'une scénographie immersive : aménagement et équipement d'un autorail à des fins touristiques",
+   "buyer": "Commission de gestion du Parc naturel Haute-Sûre Forêt d’Anlier asbl",
+   "country": "BEL",
+   "cpv": [
+    "39154000",
+    "92521100",
+    "39154000"
+   ],
+   "deadline": "2027-02-25+01:00",
+   "value": null,
+   "currency": null,
+   "published": "2026-12-16+01:00",
+   "url": "https://ted.europa.eu/en/notice/-/detail/872570-2026"
+  },
+  {
+   "category": "Mobilya & Yatak",
    "id": "864640-2026",
    "title": "Lengyelország – Orvosi felszerelések – Zakup sprzętu oraz urządzeń medycznych, tj. komory laminarnej, dygestorium, mikroskopów dla Zakładu Patomorfologii Katowickiego Centrum Onkologii.",
    "buyer": "Katowickie Centrum Onkologii",
@@ -1988,6 +2164,24 @@
    "currency": null,
    "published": "2026-12-17+01:00",
    "url": "https://ted.europa.eu/en/notice/-/detail/878205-2026"
+  },
+  {
+   "category": "Kurumsal Tekstil",
+   "id": "888698-2026",
+   "title": "Csehország – Irányítható ejtőernyő – Speciální, studentské a tandemové padáky",
+   "buyer": "Ministerstvo obrany",
+   "country": "CZE",
+   "cpv": [
+    "39523100",
+    "35000000",
+    "39523100",
+    "35000000"
+   ],
+   "deadline": null,
+   "value": "127396400",
+   "currency": "CZK",
+   "published": "2026-12-21+01:00",
+   "url": "https://ted.europa.eu/en/notice/-/detail/888698-2026"
   },
   {
    "category": "Mobilya & Yatak",
